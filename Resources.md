@@ -1,4 +1,6 @@
-# Libraries
+# Resources
+
+## Libraries
 
 - NumPy (scientific computing in Python): http://www.numpy.org
 - Keras (deep learning library): https://keras.io
@@ -6,7 +8,7 @@
 - NLTK (natural language toolkit): https://www.nltk.org
 
 
-# Tutorials/Readings
+## Tutorials/Readings
 
 - [_Finding Beautiful Yelp Photos Using Deep Learning_](https://engineeringblog.yelp.com/2016/11/finding-beautiful-yelp-photos-using-deep-learning.html)
 - [_Sentiment analysis for Yelp review classification_](https://medium.com/tensorist/classifying-yelp-reviews-using-nltk-and-scikit-learn-c58e71e962d9)
