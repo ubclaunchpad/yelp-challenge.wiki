@@ -6,6 +6,7 @@
 - Trying to predict abnormal star reviews (ie. accidental 1-star reviews for very positive reviews)- 
 - Trying to detect when a business is about to close permanently
 - Trying to measure hype or business performance based on reviews
+- Trying to spot specific words/phrases associated with positive reviews to identify qualities preferred for a given location or restaurant type.
 
 ## Image Challenge
 
