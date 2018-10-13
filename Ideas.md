@@ -10,6 +10,7 @@
 - Trying to normalize restaurant reviews based on quality, convenience (Miku vs Togo)
 - Trying to split a given review (score & text) into scores for different attributes (would need detailed reviews).
 - Trying to predict the performance of a restaurant based on its location and proximity around certain businesses (restaurant near a marijuana dispensary, lol) or even planned urban development
+- Clustering users together based on the types of restaurants they like to go to (ie. review)
 
 ## Image Challenge
 
