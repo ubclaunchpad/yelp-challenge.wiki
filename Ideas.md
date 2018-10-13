@@ -3,8 +3,9 @@
 ## Review Challenge
 
 - Trying to predict the star review that a user gave based on the review text
-- Trying to predict abnormal star reviews (ie. accidental 1-star reviews for very positive reviews)
-
+- Trying to predict abnormal star reviews (ie. accidental 1-star reviews for very positive reviews)- 
+- Trying to detect when a business is about to close permanently
+- Trying to measure hype or business performance based on reviews
 
 ## Image Challenge
 
