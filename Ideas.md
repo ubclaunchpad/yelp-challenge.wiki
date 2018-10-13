@@ -9,7 +9,7 @@
 - Trying to spot specific words/phrases associated with positive reviews to identify qualities preferred for a given location or restaurant type.
 - Trying to normalize restaurant reviews based on quality, convenience (Miku vs Togo)
 - Trying to split a given review (score & text) into scores for different attributes (would need detailed reviews).
-- Trying to predict the performance of a restaurant based on its location and proximity around certain businesses (restaurant near a marijuana dispensary, lol)
+- Trying to predict the performance of a restaurant based on its location and proximity around certain businesses (restaurant near a marijuana dispensary, lol) or even planned urban development
 
 ## Image Challenge
 
