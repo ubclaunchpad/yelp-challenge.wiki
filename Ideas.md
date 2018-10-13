@@ -7,6 +7,7 @@
 - Trying to detect when a business is about to close permanently
 - Trying to measure hype or business performance based on reviews
 - Trying to spot specific words/phrases associated with positive reviews to identify qualities preferred for a given location or restaurant type.
+- Trying to normalize restaurant reviews based on quality, convenience (Miku vs Togo)
 
 ## Image Challenge
 
