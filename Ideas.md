@@ -18,3 +18,4 @@
 
 - Identifying if an image is visually appealing or not
 - Classification of images of food vs. restaurant vs. menu
+- Trying to find similar dishes at nearby restaurants (ie. for price comparisons, bar hopping)
