@@ -15,3 +15,4 @@
 - [_Topic Modeling and Latent Dirichlet Allocation (LDA) in Python_](https://towardsdatascience.com/topic-modeling-and-latent-dirichlet-allocation-in-python-9bf156893c24?gi=26ec412175f5)
 - 3Blue1Brown video series on neural networks (https://www.youtube.com/watch?v=aircAruvnKk)
 - [Python/NumPy tutorial](http://cs231n.github.io/python-numpy-tutorial/)
+- [CPSC 340 slides and supplementary readings](https://ubc-cs.github.io/cpsc340/)
